@@ -1,0 +1,6 @@
+{
+  "name": "BravPart — Digital Products Marketplace",
+  "description": "Production-grade digital products e-commerce marketplace for UI kits, code templates, CAD assets, sound packs, and technical publications with INR Razorpay checkout, seller analytics, encrypted payouts, and admin governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
